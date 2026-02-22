@@ -36,7 +36,7 @@ function Assignment1() {
           Our server is under attack so we need to hire a special cyber security team
         </p>
         <h2 className="font-bold text-2xl mt-2">
-          Total Budget: $10,000,000
+          Total Budget: 10 Million
         </h2>
       </div>
 
